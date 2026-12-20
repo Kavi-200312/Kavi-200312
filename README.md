@@ -185,24 +185,8 @@ AI Agent (MCP / stdio)
 
 <table>
   <tr>
-    <td width="307" align="center" valign="top">
-      <strong>LinkedIn</strong><br />
-      <sub>Experience, updates &amp; DMs</sub><br /><br />
-      <a href="https://linkedin.com/in/kaviyarasu2003"><strong>/in/kaviyarasu2003 →</strong></a>
-    </td>
-    <td width="307" align="center" valign="top">
-      <strong>Portfolio</strong><br />
-      <sub>Projects &amp; background</sub><br /><br />
-      <a href="https://kaviyarasu-portfolio.web.app"><strong>kaviyarasu-portfolio.web.app →</strong></a>
-    </td>
-    <td width="307" align="center" valign="top">
-      <strong>Email</strong><br />
-      <sub>Roles &amp; engineering inquiries</sub><br /><br />
-      <a href="mailto:cskkavi2003@gmail.com"><strong>cskkavi2003@gmail.com →</strong></a>
-    </td>
+    <td width="307" align="center"><a href="https://linkedin.com/in/kaviyarasu2003"><strong>LinkedIn</strong></a></td>
+    <td width="307" align="center"><a href="https://kaviyarasu-portfolio.web.app"><strong>Portfolio</strong></a></td>
+    <td width="307" align="center"><a href="mailto:cskkavi2003@gmail.com"><strong>cskkavi2003@gmail.com</strong></a></td>
   </tr>
 </table>
-
-<p align="center">
-  <sub>Open to Full Stack &amp; Backend-Heavy roles · Bengaluru · Chennai · Coimbatore · Salem · Remote (India)</sub>
-</p>
