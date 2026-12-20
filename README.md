@@ -30,7 +30,7 @@ Most of my day-to-day engineering work lives in private company repositories; my
 
 ### Featured Projects
 
-#### [Secure MySQL MCP Server (`mysql-mcp`)](https://github.com/Kavi-200312/mysql-mcp) &nbsp;·&nbsp; <sub>Flagship Project</sub>
+#### [Secure MySQL MCP Server](https://github.com/Kavi-200312/mysql-mcp)
 
 **AST-guarded Model Context Protocol server sitting between AI coding agents and MySQL databases.**
 
@@ -63,7 +63,7 @@ AI Agent (MCP / stdio)
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="460" valign="top">
       <strong><a href="https://github.com/Kavi-200312/Chat-App">Real-Time Chat Application</a></strong><br />
       <sub>Full-stack messaging with persistent history and live presence.</sub>
       <br /><br />
@@ -75,7 +75,7 @@ AI Agent (MCP / stdio)
       <br /><br />
       <a href="https://github.com/Kavi-200312/Chat-App">Repository</a> · <a href="https://chatty-app-kavi-1312.onrender.com/">Live Demo</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="460" valign="top">
       <strong><a href="https://github.com/Kavi-200312/devops-mern-todo">Containerized MERN &amp; CI/CD</a></strong><br />
       <sub>Multi-container MERN stack with Docker Compose and Actions.</sub>
       <br /><br />
@@ -96,31 +96,31 @@ AI Agent (MCP / stdio)
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="460" valign="top">
       <strong>Backend Architecture</strong><br />
       Modular REST APIs in Node.js, Express.js, and TypeScript using controller-service-repository layering, Kysely, and Zod/OpenAPI validation.
     </td>
-    <td width="50%" valign="top">
+    <td width="460" valign="top">
       <strong>Database Optimization</strong><br />
       MySQL composite indexing, sargable query rewrites, N+1 elimination, connection-pool sizing, and resolving InnoDB row-locking contention.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="460" valign="top">
       <strong>Asynchronous Job Processing</strong><br />
       Redis and BullMQ background queues, scheduled End-of-Day (EOD) cron workflows, and reliable recurring policy automation.
     </td>
-    <td width="50%" valign="top">
+    <td width="460" valign="top">
       <strong>Authentication &amp; Authorization</strong><br />
       Role- and scope-based access control (RBAC), centralized SSO onboarding, JWT, OTP, WebAuthn flows, and structured audit logging.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="460" valign="top">
       <strong>REST API &amp; Observability</strong><br />
       Contract-first request validation, Swagger/OpenAPI documentation, Pino structured request tracing, and clean domain error handling.
     </td>
-    <td width="50%" valign="top">
+    <td width="460" valign="top">
       <strong>Full-Stack Application Delivery</strong><br />
       React.js and TypeScript interfaces with Redux Toolkit, TanStack Query, TanStack Table (server-side pagination &amp; filtering), and Tailwind CSS.
     </td>
