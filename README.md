@@ -30,60 +30,62 @@ Most of my day-to-day engineering work lives in private company repositories; my
 
 ### Featured Projects
 
+#### [Secure MySQL MCP Server (`mysql-mcp`)](https://github.com/Kavi-200312/mysql-mcp) &nbsp;·&nbsp; <sub>Flagship Project</sub>
+
+**AST-guarded Model Context Protocol server sitting between AI coding agents and MySQL databases.**
+
+Standard MySQL MCP servers execute raw SQL strings directly. `mysql-mcp` adds an AST validation layer, write-approval policies, and isolated connection pools so AI agents can inspect schemas and query databases safely.
+
+```text
+AI Agent (MCP / stdio)
+  └─▶ node-sql-parser (AST Guard)
+        └─▶ Write Approval Policy
+              └─▶ Read-Only / Transactional Writer Pools
+                    └─▶ Automated SSH Tunnel ──▶ MySQL
+```
+
+- **SQL Safety Gate:** Blocks multi-statement injection, destructive DDL, and unguarded `UPDATE` / `DELETE` queries missing `WHERE` clauses.
+- **Pool Isolation & Connectivity:** Separate read-only and transactional writer pools via `mysql2`, plus automated SSH tunneling.
+- **Observability & Quality:** Zod schema validation, credential-redacting `Pino` audit logs, strict TypeScript 5.8, and `Vitest` test suite.
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js%2020+-161B22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=61AEE3" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Zod-161B22?style=flat-square&logo=zod&logoColor=58A6FF" alt="Zod" />
+  <img src="https://img.shields.io/badge/Pino-161B22?style=flat-square&logo=nodedotjs&logoColor=68A634" alt="Pino" />
+  <img src="https://img.shields.io/badge/Vitest-161B22?style=flat-square&logo=vitest&logoColor=6E9F18" alt="Vitest" />
+</p>
+
+[View Repository →](https://github.com/Kavi-200312/mysql-mcp)
+
+<br />
+
 <table>
   <tr>
-    <td colspan="2">
-      <h4><a href="https://github.com/Kavi-200312/mysql-mcp">Secure MySQL MCP Server (mysql-mcp)</a> &nbsp;·&nbsp; <sub>Flagship Project</sub></h4>
-      <p><strong>AST-guarded Model Context Protocol server sitting between AI coding agents and MySQL databases.</strong></p>
-      <p>Standard MySQL MCP servers execute raw SQL strings directly. <code>mysql-mcp</code> adds an AST validation layer, write-approval policies, and isolated connection pools so AI agents can inspect schemas and query databases safely.</p>
-<pre><code>AI Agent (MCP / stdio) ──▶ node-sql-parser (AST Guard) ──▶ Approval Policy ──▶ Read-Only / Writer Pools ──▶ SSH Tunnel ──▶ MySQL</code></pre>
-      <ul>
-        <li><strong>SQL Safety Gate:</strong> Blocks multi-statement injection, destructive DDL, and unguarded <code>UPDATE</code> / <code>DELETE</code> queries missing <code>WHERE</code> clauses.</li>
-        <li><strong>Pool Isolation &amp; Connectivity:</strong> Separate read-only and transactional writer pools via <code>mysql2</code>, plus automated SSH tunneling.</li>
-        <li><strong>Observability &amp; Quality:</strong> Zod schema validation, credential-redacting <code>Pino</code> audit logs, strict TypeScript 5.8, and <code>Vitest</code> test suite.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Node.js%2020+-161B22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-        <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-        <img src="https://img.shields.io/badge/Zod-161B22?style=flat-square&logo=zod&logoColor=3E67B1" alt="Zod" />
-        <img src="https://img.shields.io/badge/Pino-161B22?style=flat-square&logo=nodedotjs&logoColor=687634" alt="Pino" />
-        <img src="https://img.shields.io/badge/Vitest-161B22?style=flat-square&logo=vitest&logoColor=6E9F18" alt="Vitest" />
-        &nbsp;→&nbsp; <a href="https://github.com/Kavi-200312/mysql-mcp"><strong>Repository</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kavi-200312/Chat-App">Real-Time Chat Application</a></h4>
-      <p>Full-stack real-time messaging platform with persistent chat history and live user presence.</p>
-      <ul>
-        <li>JWT-based authentication and bcrypt password hashing</li>
-        <li>Direct &amp; room messaging over WebSockets (Socket.IO)</li>
-        <li>Online user presence and read/unread indicators</li>
-      </ul>
-      <p>
-        <code>MongoDB</code> <code>Express.js</code> <code>React.js</code> <code>Node.js</code> <code>Socket.IO</code>
-      </p>
-      <p>
-        <a href="https://github.com/Kavi-200312/Chat-App"><strong>Repository</strong></a> &nbsp;·&nbsp;
-        <a href="https://chatty-app-kavi-1312.onrender.com/"><strong>Live Demo</strong></a>
-      </p>
+      <strong><a href="https://github.com/Kavi-200312/Chat-App">Real-Time Chat Application</a></strong><br />
+      <sub>Full-stack messaging with persistent history and live presence.</sub>
+      <br /><br />
+      • JWT authentication &amp; bcrypt hashing<br />
+      • Direct &amp; room messaging via Socket.IO<br />
+      • Online presence &amp; read/unread states
+      <br /><br />
+      <code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>Socket.IO</code>
+      <br /><br />
+      <a href="https://github.com/Kavi-200312/Chat-App">Repository</a> · <a href="https://chatty-app-kavi-1312.onrender.com/">Live Demo</a>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/Kavi-200312/devops-mern-todo">Containerized MERN Stack &amp; CI/CD</a></h4>
-      <p>Multi-container full-stack application packaged with Docker Compose and automated GitHub Actions workflows.</p>
-      <ul>
-        <li>3-service <code>docker-compose.yml</code> (<code>mongo</code>, <code>backend</code>, <code>frontend</code>) on a bridge network with persistent volume</li>
-        <li>Separate <code>ci.yml</code> and <code>cd.yml</code> GitHub Actions pipelines</li>
-        <li>Environment-scoped production configuration</li>
-      </ul>
-      <p>
-        <code>Docker</code> <code>Docker Compose</code> <code>GitHub Actions</code> <code>MERN</code>
-      </p>
-      <p>
-        <a href="https://github.com/Kavi-200312/devops-mern-todo"><strong>Repository</strong></a>
-      </p>
+      <strong><a href="https://github.com/Kavi-200312/devops-mern-todo">Containerized MERN &amp; CI/CD</a></strong><br />
+      <sub>Multi-container MERN stack with Docker Compose and Actions.</sub>
+      <br /><br />
+      • 3-service Compose (Mongo, API, UI) + volume<br />
+      • Isolated bridge network &amp; env-scoped configs<br />
+      • Separate CI (<code>ci.yml</code>) &amp; CD (<code>cd.yml</code>) workflows
+      <br /><br />
+      <code>Docker</code> <code>Compose</code> <code>GitHub Actions</code> <code>MERN</code>
+      <br /><br />
+      <a href="https://github.com/Kavi-200312/devops-mern-todo">Repository</a>
     </td>
   </tr>
 </table>
@@ -132,35 +134,35 @@ Most of my day-to-day engineering work lives in private company repositories; my
 **Languages**  
 <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
 <img src="https://img.shields.io/badge/JavaScript%20(ES6+)-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-<img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="SQL" />
+<img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=61AEE3" alt="SQL" />
 
 **Backend**  
 <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
 <img src="https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express.js" />
 <img src="https://img.shields.io/badge/Kysely-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="Kysely" />
-<img src="https://img.shields.io/badge/Zod-161B22?style=flat-square&logo=zod&logoColor=3E67B1" alt="Zod" />
+<img src="https://img.shields.io/badge/Zod-161B22?style=flat-square&logo=zod&logoColor=58A6FF" alt="Zod" />
 <img src="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-161B22?style=flat-square&logo=swagger&logoColor=85EA2D" alt="Swagger/OpenAPI" />
-<img src="https://img.shields.io/badge/Pino-161B22?style=flat-square&logo=nodedotjs&logoColor=687634" alt="Pino" />
+<img src="https://img.shields.io/badge/Pino-161B22?style=flat-square&logo=nodedotjs&logoColor=68A634" alt="Pino" />
 
 **Databases &amp; Caching**  
-<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=61AEE3" alt="MySQL" />
 <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
 <img src="https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
 <img src="https://img.shields.io/badge/BullMQ-161B22?style=flat-square&logo=redis&logoColor=FF6B6B" alt="BullMQ" />
 
 **Frontend**  
 <img src="https://img.shields.io/badge/React.js-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js" />
-<img src="https://img.shields.io/badge/Redux%20Toolkit-161B22?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux Toolkit" />
+<img src="https://img.shields.io/badge/Redux%20Toolkit-161B22?style=flat-square&logo=redux&logoColor=9B72E8" alt="Redux Toolkit" />
 <img src="https://img.shields.io/badge/TanStack%20Query-161B22?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" />
 <img src="https://img.shields.io/badge/TanStack%20Table-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="TanStack Table" />
 <img src="https://img.shields.io/badge/Tailwind%20CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
 
 **DevOps &amp; Infrastructure**  
 <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-<img src="https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" />
-<img src="https://img.shields.io/badge/PM2-161B22?style=flat-square&logo=pm2&logoColor=2B037A" alt="PM2" />
+<img src="https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=00B140" alt="Nginx" />
+<img src="https://img.shields.io/badge/PM2-161B22?style=flat-square&logo=pm2&logoColor=A78BFA" alt="PM2" />
 <img src="https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=58A6FF" alt="GitHub Actions" />
 
 **Tools &amp; Auth**  
 <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
