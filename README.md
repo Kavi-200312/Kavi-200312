@@ -71,8 +71,13 @@ AI Agent (MCP / stdio)
       • Direct &amp; room messaging via Socket.IO<br />
       • Online presence &amp; read/unread states
       <br /><br />
-      <code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>Socket.IO</code>
-      <br /><br />
+      <p>
+        <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
+        <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Socket.IO-161B22?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO" />
+      </p>
       <a href="https://github.com/Kavi-200312/Chat-App">Repository</a> · <a href="https://chatty-app-kavi-1312.onrender.com/">Live Demo</a>
     </td>
     <td width="460" valign="top">
@@ -83,8 +88,13 @@ AI Agent (MCP / stdio)
       • Isolated bridge network &amp; env-scoped configs<br />
       • Separate CI (<code>ci.yml</code>) &amp; CD (<code>cd.yml</code>) workflows
       <br /><br />
-      <code>Docker</code> <code>Compose</code> <code>GitHub Actions</code> <code>MERN</code>
-      <br /><br />
+      <p>
+        <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+        <img src="https://img.shields.io/badge/Compose-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker Compose" />
+        <img src="https://img.shields.io/badge/GitHub%20Actions-161B22?style=flat-square&logo=githubactions&logoColor=58A6FF" alt="GitHub Actions" />
+        <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+      </p>
       <a href="https://github.com/Kavi-200312/devops-mern-todo">Repository</a>
     </td>
   </tr>
@@ -171,18 +181,28 @@ AI Agent (MCP / stdio)
 
 ---
 
-<div align="center">
-
 ### Connect
 
-<a href="https://linkedin.com/in/kaviyarasu2003">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://kaviyarasu-portfolio.web.app">
-  <img src="https://img.shields.io/badge/Portfolio-1B365D?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="mailto:cskkavi2003@gmail.com">
-  <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
-</a>
+<table>
+  <tr>
+    <td width="307" align="center" valign="top">
+      <strong>LinkedIn</strong><br />
+      <sub>Experience, updates &amp; DMs</sub><br /><br />
+      <a href="https://linkedin.com/in/kaviyarasu2003"><strong>/in/kaviyarasu2003 →</strong></a>
+    </td>
+    <td width="307" align="center" valign="top">
+      <strong>Portfolio</strong><br />
+      <sub>Projects &amp; background</sub><br /><br />
+      <a href="https://kaviyarasu-portfolio.web.app"><strong>kaviyarasu-portfolio.web.app →</strong></a>
+    </td>
+    <td width="307" align="center" valign="top">
+      <strong>Email</strong><br />
+      <sub>Roles &amp; engineering inquiries</sub><br /><br />
+      <a href="mailto:cskkavi2003@gmail.com"><strong>cskkavi2003@gmail.com →</strong></a>
+    </td>
+  </tr>
+</table>
 
-</div>
+<p align="center">
+  <sub>Open to Full Stack &amp; Backend-Heavy roles · Bengaluru · Chennai · Coimbatore · Salem · Remote (India)</sub>
+</p>
